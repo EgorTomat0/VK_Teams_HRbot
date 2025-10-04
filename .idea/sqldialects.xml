@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDialectMappings">
+    <file url="file://$PROJECT_DIR$/internal/migrations/20250420165700_onboarding_forms.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/internal/migrations/20250420165702_user.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/internal/migrations/20250421125828_file.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/internal/migrations/20250421131133_leave_request.sql" dialect="PostgreSQL" />
+    <file url="file://$PROJECT_DIR$/internal/repository/onboardingForm/onboardingForm.go" dialect="GenericSQL" />
+  </component>
+</project>
